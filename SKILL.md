@@ -1,5 +1,5 @@
 ---
-name: tech-article-writing
+name: article-writing
 description: 中文文章的写作、修改与审稿规范,成稿专业、克制、没有 AI 味。用于写或改面向读者发布的文章(博客、公众号、专栏、教程、评论、介绍、分析等)、给文章起标题或配图、审稿去 AI 味。
 ---
 

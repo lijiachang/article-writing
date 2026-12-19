@@ -1,16 +1,16 @@
-# tech-article-writing
+# article-writing
 
 中文文章的写作 skill，用于 Claude Code 等支持 Agent Skills 的工具。规则从作者对历史文章的手动修改中提炼而来，覆盖标题、引言、正文结构、措辞、配图和审稿，重点是事实准确、表述克制、去除 AI 味。不限主题，适用于博客、公众号、专栏、教程等。
 
 ## 安装
 
 ```bash
-git clone https://github.com/lijiachang/tech-article-writing.git ~/.claude/skills/tech-article-writing
+git clone https://github.com/lijiachang/article-writing.git ~/.claude/skills/article-writing
 ```
 
 ## 使用
 
-直接描述任务，或用 `/tech-article-writing` 调用：
+直接描述任务，或用 `/article-writing` 调用：
 
 - 写一篇关于某个主题的文章
 - 按写作规范审一下这篇文章，去掉 AI 味
