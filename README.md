@@ -1,6 +1,6 @@
 # tech-article-writing
 
-中文技术文章的写作 skill，用于 Claude Code 等支持 Agent Skills 的工具。规则从作者对历史文章的手动修改中提炼而来，覆盖标题、引言、正文结构、代码示例、实测数据、措辞、配图和审稿，重点是事实准确、表述克制、去除 AI 味。适用于博客、公众号、专栏、教程等。
+中文文章的写作 skill，用于 Claude Code 等支持 Agent Skills 的工具。规则从作者对历史文章的手动修改中提炼而来，覆盖标题、引言、正文结构、措辞、配图和审稿，重点是事实准确、表述克制、去除 AI 味。不限主题，适用于博客、公众号、专栏、教程等。
 
 ## 安装
 
@@ -12,10 +12,10 @@ git clone https://github.com/lijiachang/tech-article-writing.git ~/.claude/skill
 
 直接描述任务，或用 `/tech-article-writing` 调用：
 
-- 写一篇讲无锁队列的技术文章
+- 写一篇关于某个主题的文章
 - 按写作规范审一下这篇文章，去掉 AI 味
 - 给这篇文章起几个标题
-- 给第三节画一张配图
+- 给这篇文章画一张配图
 
 ## 内容
 
@@ -23,6 +23,7 @@ git clone https://github.com/lijiachang/tech-article-writing.git ~/.claude/skill
 | --- | --- |
 | `SKILL.md` | 写作流程和写作规范 |
 | `references/review-standards.md` | 审稿细则和反例 |
+| `references/technical-articles.md` | 含代码、实测数据、终端输出的文章的补充规则，用到时才读取 |
 | `references/figure-style.md` | 手绘风格配图的画法 |
 | `assets/figure-example.svg`、`.png` | 配图示例 |
 | `scripts/lint_article.py` | 检查加粗边界、资料来源指涉、章节交叉引用和禁用词 |
